@@ -43,7 +43,9 @@ Variant Information Standardization Collegium (VISC) #1
 * [gnomAD SV 論文](https://www.nature.com/articles/s41586-020-2287-8)
 * [SPARQLthonでの議論まとめ](https://docs.google.com/document/d/1s-t-WCP_G1r5iiuBC1cQnBMTkFZTI1JsBk5_phA7fss/edit#) by 藤澤
 * [バリアントタイプ一覧](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing)
-* [がんのSVの論文](https://www.nature.com/articles/s41586-019-1913-9) 
+* [がんのSVの論文(PCAWG)](https://www.nature.com/articles/s41586-019-1913-9) 
+* [がんのLINE1の論文(PCAWG)](https://www.nature.com/articles/s41588-019-0562-0)
+* [NanoporeでのSV検出論文](https://www.biorxiv.org/content/10.1101/2020.07.22.214262v1)
 
 ## 参加者
 
