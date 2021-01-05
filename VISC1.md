@@ -23,7 +23,8 @@ Variant Information Standardization Collegium (VISC) #1
 * 1月6日 ([Zoom](https://us04web.zoom.us/j/78486959933?pwd=a1h3YitjQTNSbDdrVDFHSUh5VmFGZz09))
   * 09:00-12:00 バリアントの表現とRDF化
   * 13:00-17:00 構造変異の表現とRDF化
-  * 17:00-18:00 TogoVar, JVar リモート会議
+  * 14:00-15:00 TogoVar, JVar リモート会議
+  * 17:00-18:00 構造変異の表現とRDF化
 * 1月7日 ([Zoom](https://us04web.zoom.us/j/76777604855?pwd=bG1kRWRJQnNqb25sUzJFSVRjSllXdz09))
   * 09:00-11:00 標準化のまとめとTODO整理
   * 11:00-12:00 ラップアップ、リモート会議
