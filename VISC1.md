@@ -32,7 +32,7 @@ Variant Information Standardization Collegium (VISC) #1
 
 ### スライド
 
-* TODO
+* [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1TUtw2BsIoADu2YETCaxBIIg89XaLmrprAlYcOTI9_hs/edit?usp=sharing)
 
 ### ドキュメント
 
