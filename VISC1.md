@@ -2,9 +2,9 @@
 
 Variant Information Standardization Collegium (VISC) #1
 
-• 日程：第1回 バリアント情報標準化研究会  1/5(火)午後 〜 7(木) 午前
-• 場所：佐勘（仙台市）
-• 参加費：なし
+* 日程：第1回 バリアント情報標準化研究会  1/5(火)午後 〜 7(木) 午前
+* 場所：佐勘（仙台市）
+* 参加費：なし
 * ウェブサイト: https://sites.google.com/kyoto-u.ac.jp/visc1
 
 ## 開催趣旨
