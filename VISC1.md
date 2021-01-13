@@ -22,28 +22,24 @@ Variant Information Standardization Collegium (VISC) #1
   * 17:00-19:00 MGeND-TogoVar-JVar連携とゴール設定
 * 1月6日 ([Zoom](https://us04web.zoom.us/j/78486959933?pwd=a1h3YitjQTNSbDdrVDFHSUh5VmFGZz09))
   * 09:00-12:00 バリアントの表現とRDF化
-  * 13:00-17:00 構造変異の表現とRDF化
   * 14:00-15:00 TogoVar, JVar リモート会議
-  * 17:00-18:00 構造変異の表現とRDF化
+  * 15:00-19:00 複雑な構造変異の表現とRDF化
 * 1月7日 ([Zoom](https://us04web.zoom.us/j/76777604855?pwd=bG1kRWRJQnNqb25sUzJFSVRjSllXdz09))
-  * 09:00-11:00 標準化のまとめとTODO整理
+  * 09:00-11:00 標準化のまとめと今後のTODO整理
   * 11:00-12:00 ラップアップ、リモート会議
 
 ## 資料
 
-### スライド
+### 検討内容
 
-* [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1TUtw2BsIoADu2YETCaxBIIg89XaLmrprAlYcOTI9_hs/edit?usp=sharing)
+* 共有フォルダ [Google drive](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing)
+* スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1TUtw2BsIoADu2YETCaxBIIg89XaLmrprAlYcOTI9_hs/edit?usp=sharing)
+* ドキュメント [バリアントタイプ一覧](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing)
 
-### 共有フォルダ
-
-* [Google drive](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing)
-
-### ドキュメント
+### 関連資料
 
 * [gnomAD SV 論文](https://www.nature.com/articles/s41586-020-2287-8)
 * [SPARQLthonでの議論まとめ](https://docs.google.com/document/d/1s-t-WCP_G1r5iiuBC1cQnBMTkFZTI1JsBk5_phA7fss/edit#) by 藤澤
-* [バリアントタイプ一覧](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing)
 * [がんのSVの論文(PCAWG)](https://www.nature.com/articles/s41586-019-1913-9) 
 * [がんのLINE1の論文(PCAWG)](https://www.nature.com/articles/s41588-019-0562-0)
 * [NanoporeでのSV検出論文](https://www.biorxiv.org/content/10.1101/2020.07.22.214262v1)
