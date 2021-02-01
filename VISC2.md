@@ -42,5 +42,5 @@ Variant Information Standardization Collegium (VISC) #2
 * MGeND: 鎌田
 * JVar: 藤澤
 * TogoVar: 佐藤
-* Stanza: 浦嶌
+* Stanza: 浦嶌・永野・平原・中嶋
 
