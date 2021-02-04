@@ -1,6 +1,6 @@
-## 第2回バリアント情報標準化研究会
+## バリアント情報標準化研究会 第1回ハッカソン
 
-Variant Information Standardization Collegium (VISC) #2
+Variant Information Standardization Collegium (VISC) hackathon #1
 
 * 日程：第2回 バリアント情報標準化研究会  2/18(木)午後 〜 20(土) 午前
 * 場所：丸駒旅館（千歳市）
@@ -9,7 +9,7 @@ Variant Information Standardization Collegium (VISC) #2
 ## 開催趣旨
 
 * バリアントRDFの仕上げ
-* メタスタンザでの TogoVar/MGeND/DPV の表現
+* メタスタンザでの TogoVar/MGeND/DPV の表現とスタンザ間連携
 
 ## Program
 
