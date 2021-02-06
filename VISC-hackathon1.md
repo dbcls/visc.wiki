@@ -18,9 +18,9 @@ Variant Information Standardization Collegium (VISC) hackathon #1
 ## Program
 
 * 2月18日
-  * 15:00-19:00 開催趣旨説明、課題整理
+  * 13:00-19:00 バリアント情報のRDF標準化と各バリアントデータベースへの対応
 * 2月19日
-  * 09:00-19:00 バリアントのRDF化およびメタスタンザでの表現
+  * 09:00-19:00 メタスタンザでの TogoVar/MGeND/DPV の表現とスタンザ間連携
 * 2月20日
   * 09:00-12:00 ラップアップ
 
