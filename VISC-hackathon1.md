@@ -2,7 +2,7 @@
 
 Variant Information Standardization Collegium (VISC) hackathon #1
 
-* 日程：バリアント情報標準化研究会 第1回ハッカソン 2/18(木)午後 〜 20(土) 午前
+* 日程：2/18(木) 午後 〜 20(土) 午前
 * 場所：丸駒旅館（千歳市）
 * 参加費：なし
 
