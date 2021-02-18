@@ -27,7 +27,7 @@ Variant Information Standardization Collegium (VISC) hackathon #1
 
 * 共有フォルダ [Google drive](https://drive.google.com/drive/folders/1XYnRAJnMweRBISJTbshYrx0Bevbl-T2M?usp=sharing) ([VISC1](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing))
 * スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1ZLny46lOafo11QKHxgNOTblvDZ_hcbvhrToUfQ4U_jA/edit?usp=sharing) ([VISC1](https://docs.google.com/presentation/d/1TUtw2BsIoADu2YETCaxBIIg89XaLmrprAlYcOTI9_hs/edit?usp=sharing))
-* ドキュメント [作業メモ](https://docs.google.com/document/d/1omcA4-sIJhJ-fxLTw4Z696HANIgaHVntZ375ifzHxeY/edit?usp=sharing) ([VISC1](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing))
+* ドキュメント [作業メモ](https://docs.google.com/document/d/1omcA4-sIJhJ-fxLTw4Z696HANIgaHVntZ375ifzHxeY/edit?usp=sharing) ([VISC1](https://docs.google.com/document/d/1NFLJcUesj8_FlPpLlaGmUHAN2kSI1D500BLCvRnyR0A/edit?usp=sharing))
 
 ### 関連資料
 
