@@ -5,3 +5,6 @@ Welcome to the VISC Wiki!
 * [VISC1](https://github.com/dbcls/visc/wiki/VISC1) 2021-01-05 ~ 2021-01-07 @ Sakan, Sendai, Japan
 * [VISC-hackathon1](https://github.com/dbcls/visc/wiki/VISC-hackathon1) 2021-02-18 ~ 2021-02-20 @ Marukoma, Chitose, Japan
 
+## Assets
+
+* Google drive [VISC](https://drive.google.com/drive/folders/1duNPRtAci0t-KNWVr0nx-3i7WkHm9a7E?usp=sharing)
