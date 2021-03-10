@@ -7,4 +7,4 @@ Welcome to the VISC Wiki!
 
 ## Assets
 
-* Google drive [VISC](https://drive.google.com/drive/folders/1duNPRtAci0t-KNWVr0nx-3i7WkHm9a7E?usp=sharing)
+* Google drive [VISC](https://drive.google.com/drive/folders/1duNPRtAci0t-KNWVr0nx-3i7WkHm9a7E?usp=sharing) (incl. GVO master sheet)
