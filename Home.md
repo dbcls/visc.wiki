@@ -12,3 +12,6 @@ Welcome to the VISC Wiki!
 ## See also
 
 * [EBI RDF validator](https://github.com/EBIvariation/vcf-validator)
+* [NBDC/DDBJ RDF converter](https://github.com/togovar/vcf2rdf)
+* [NBDC/DDBJ RDF validator](https://github.com/ddbj/namahage)
+
