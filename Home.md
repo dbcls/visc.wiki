@@ -15,3 +15,12 @@ Welcome to the VISC Wiki!
 * [NBDC/DDBJ RDF converter](https://github.com/togovar/vcf2rdf)
 * [NBDC/DDBJ RDF validator](https://github.com/ddbj/namahage)
 * [Biointerchange](https://github.com/BioInterchange/BioInterchangeC)
+
+### vcf2rdf etc.
+
+* https://github.com/fstrozzi/bioruby-vcf2rdf
+* https://github.com/vcflib/bio-vcf
+* http://lindenb.github.io/jvarkit/VcfToRdf.html
+* https://academic.oup.com/bioinformatics/article/33/4/547/2593587
+
+* 
