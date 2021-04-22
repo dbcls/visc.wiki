@@ -23,4 +23,7 @@ Welcome to the VISC Wiki!
 * http://lindenb.github.io/jvarkit/VcfToRdf.html
 * https://academic.oup.com/bioinformatics/article/33/4/547/2593587
 
-* 
+### RDF
+
+* https://github.com/vgteam/vg/wiki
+* https://github.com/vgteam/vg/wiki/RDF%3A-for-VG
