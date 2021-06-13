@@ -9,7 +9,6 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 ## 開催趣旨
 
 現在、国内のゲノム変異のデータベース（NBDC/DBCLS の TogoVar、京大の MGeND、遺伝研の JVar など）を中心にバリアント情報の RDF 標準化が進んできています。
-これらのデータベースはメタスタンザの最初の利用先の一つとなる予定で、各データベースを模したメタスタンザ用のスタイルの作成も進んでいます。
 このミニハッカソンでは、SVをRDFで標準化するための開発を行います。
 
 ## Program
