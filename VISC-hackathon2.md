@@ -30,6 +30,10 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 * スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1Bd-RcRr7ug3UfSWJzj4ArfTT4CEgL7B2I4VzMqr8Iss/edit?usp=sharing) ([VISC1](https://docs.google.com/presentation/d/1TUtw2BsIoADu2YETCaxBIIg89XaLmrprAlYcOTI9_hs/edit?usp=sharing), [VISC-hackathon1](https://docs.google.com/presentation/d/1ZLny46lOafo11QKHxgNOTblvDZ_hcbvhrToUfQ4U_jA/edit?usp=sharing))
 * ドキュメント [作業メモ](https://docs.google.com/document/d/1jecNysArOXaKaYE4yTrmr8ur3YMki2OU2YSsHTD7Q50/edit?usp=sharing) ([VISC1](https://docs.google.com/document/d/1NFLJcUesj8_FlPpLlaGmUHAN2kSI1D500BLCvRnyR0A/edit?usp=sharing), [VISC-hackathon1](https://docs.google.com/document/d/1jecNysArOXaKaYE4yTrmr8ur3YMki2OU2YSsHTD7Q50/edit?usp=sharing))
 
+### 関連資料
+
+* [RDF for vg](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs)
+
 ## 参加者
 
 * DBCLS: 片山・川島・守屋
