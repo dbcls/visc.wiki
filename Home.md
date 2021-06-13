@@ -2,9 +2,9 @@ Welcome to the VISC Wiki!
 
 ## Meetings
 
-* [VISC1](https://github.com/dbcls/visc/wiki/VISC1) 2021-01-05 ~ 2021-01-07 @ Sakan, Sendai, Japan
-* [VISC-hackathon1](https://github.com/dbcls/visc/wiki/VISC-hackathon1) 2021-02-18 ~ 2021-02-20 @ Marukoma, Chitose, Japan
-* [VISC-hackathon2](https://github.com/dbcls/visc/wiki/VISC-hackathon2) 2021-06-23 ~ 2021-02-26 @ Mishima, Japan
+* [VISC1](https://github.com/dbcls/visc/wiki/VISC1) 2021-01-05 ~ 2021-01-07 @ Sakan, Sendai, Miyagi, Japan
+* [VISC-hackathon1](https://github.com/dbcls/visc/wiki/VISC-hackathon1) 2021-02-18 ~ 2021-02-20 @ Marukoma, Chitose, Hokkaido, Japan
+* [VISC-hackathon2](https://github.com/dbcls/visc/wiki/VISC-hackathon2) 2021-06-23 ~ 2021-02-26 @ Mishima, Shizuoka, Japan
 
 ## Assets
 
