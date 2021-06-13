@@ -33,6 +33,7 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 ### 関連資料
 
 * [RDF for vg](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs)
+* [GVO](https://github.com/dbcls/visc/blob/variant-rdf-spec/ontology/gvo.ttl), [GVO検討シート](https://docs.google.com/spreadsheets/d/1ThBmSOKT74AkV9wg8tmohaAAYenYR-Mg2EQaYU-ydsk/edit?usp=sharing)
 
 ## 参加者
 
