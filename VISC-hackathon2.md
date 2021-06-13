@@ -16,7 +16,7 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 * 6月23日
   * 15:00-18:00 キックオフ
 * 6月24日
-  * 09:00-19:00 RDFでのSV表現標準化
+  * 09:00-19:00 GVOオントロジーの作成
 * 6月25日
   * 09:00-19:00 RDFでのSV表現標準化
 * 6月26日
