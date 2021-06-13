@@ -33,6 +33,7 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 ### 関連資料
 
 * [vg RDF](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG)
+  * https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs の `The offset from the start of the path. Not serialized yet in vg view` 部分が必要
 * [gnomAD SV 論文](https://www.nature.com/articles/s41586-020-2287-8)
 * [SPARQLthonでの議論まとめ](https://docs.google.com/document/d/1s-t-WCP_G1r5iiuBC1cQnBMTkFZTI1JsBk5_phA7fss/edit#) by 藤澤
 * [がんのSVの論文(PCAWG)](https://www.nature.com/articles/s41586-019-1913-9) 
