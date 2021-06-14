@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) hackathon #2
 
 * 日程：2021/6/23(水) 〜 26(土)
-* 場所： 遺伝学研究所 / Airbnb (合宿会場)
+* 場所： 京都大学/Airbnb (合宿会場)
 * 参加費：なし
 
 ## 開催趣旨
