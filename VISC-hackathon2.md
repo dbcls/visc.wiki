@@ -42,3 +42,4 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 * JVar: 藤澤
 * TogoVar: 佐藤
 * ToMMo: 荻島 (リモート参加)
+* がんセ： 山下 (リモート参加)
