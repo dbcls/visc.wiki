@@ -40,7 +40,7 @@ Variant Information Standardization Collegium (VISC) hackathon #2
   * [GitHub CHM13](https://github.com/marbl/CHM13)
 * [RDF for vg](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs)
   * [SapFhir](https://github.com/JervenBolleman/sapfhir)
-  * [Odgi](https://github.com/pangenome/spodgi/blob/master/spodgi/OdgiStore.py)
+  * [SpOdgi](https://github.com/pangenome/spodgi/blob/master/spodgi/OdgiStore.py)
 * [GVO](https://github.com/dbcls/visc/blob/variant-rdf-spec/ontology/gvo.ttl), [GVO検討シート](https://docs.google.com/spreadsheets/d/1ThBmSOKT74AkV9wg8tmohaAAYenYR-Mg2EQaYU-ydsk/edit?usp=sharing)
 
 ## 参加者
