@@ -37,6 +37,7 @@ Variant Information Standardization Collegium (VISC) hackathon #2
   * [Human Pangenome Reference Consortium](https://humanpangenome.org/)
   * [Nature news](https://www.nature.com/articles/d41586-021-01506-w)
   * [bioRxiv preprint](https://www.biorxiv.org/content/10.1101/2021.05.26.445798v1)
+  * [GitHub CHM13](https://github.com/marbl/CHM13)
 * [RDF for vg](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs)
   * [SapFhir](https://github.com/JervenBolleman/sapfhir)
   * [Odgi](https://github.com/pangenome/spodgi/blob/master/spodgi/OdgiStore.py)
