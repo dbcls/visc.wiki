@@ -43,7 +43,8 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 * [RDF for vg](https://github.com/vgteam/vg/wiki/RDF%3A-for-VG#querying-variation-graphs), [vg ontology](https://github.com/vgteam/vg/tree/master/ontology)
   * [SapFhir](https://github.com/JervenBolleman/sapfhir)
   * [SpOdgi](https://github.com/pangenome/spodgi/blob/master/spodgi/OdgiStore.py)
-* [GVO](https://github.com/dbcls/visc/blob/variant-rdf-spec/ontology/gvo.ttl), [GVO検討シート](https://docs.google.com/spreadsheets/d/1ThBmSOKT74AkV9wg8tmohaAAYenYR-Mg2EQaYU-ydsk/edit?usp=sharing)
+* [GVO](https://github.com/dbcls/visc/blob/variant-rdf-spec/ontology/gvo.ttl)
+  * [GVO検討シート](https://docs.google.com/spreadsheets/d/1ThBmSOKT74AkV9wg8tmohaAAYenYR-Mg2EQaYU-ydsk/edit?usp=sharing)
 
 ## 参加者
 
@@ -52,4 +53,4 @@ Variant Information Standardization Collegium (VISC) hackathon #2
 * JVar: 藤澤
 * TogoVar: 佐藤
 * ToMMo: 荻島 (リモート参加)
-* がんセ： 山下 (リモート参加)
+* がんセ： 山下、白石 (リモート参加)
