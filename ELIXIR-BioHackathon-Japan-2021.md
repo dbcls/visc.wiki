@@ -1,4 +1,4 @@
-* Dates: 2021-11-08 ~ 2021-11-12
+* Dates: 2021-11-08 ~ 2021-11-13
 * Place: Conference room @ Hakone, Sizuoka, Japan
 * Official web site: https://biohackathon-europe.org/projects.html
 
@@ -16,4 +16,17 @@
   * Hirotaka Suetake (U Tokyo)
   * Tomoya Tanjo (NIG)
   * Manabu Ishii (GAJ)
+
+### Schedule
+
+* 2021-11-08
+  * 16:00-25:00 Hackathon
+* 2021-11-09
+  * 16:00-25:00 Hackathon
+* 2021-11-10
+  * 16:00-25:00 Hackathon
+* 2021-11-11
+  * 16:00-25:00 Hackathon
+* 2021-11-12
+  * 16:00-25:00 Hackathon
 
