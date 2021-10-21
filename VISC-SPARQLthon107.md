@@ -48,7 +48,9 @@ Jerven
 `spodgi implemented in Rust.`
 @Daisuke Satoh Rust出番ですね…
 
-[rs-spodgi](https://github.com/AndreaGuarracino/rs-spodgi)これが使えると
+### [rs-spodgi](https://github.com/AndreaGuarracino/rs-spodgi)
+
+これが使えると、
 
 前回の予想作業：
 https://docs.google.com/presentation/d/1Bd-RcRr7ug3UfSWJzj4ArfTT4CEgL7B2I4VzMqr8Iss/edit#slide=id.ge2167ae50b_10_5
