@@ -20,13 +20,18 @@
 ### Schedule
 
 * 2021-11-08
+  * 14:00-16:00 Lecture
   * 16:00-25:00 Hackathon
 * 2021-11-09
+  * 14:00-16:00 Lecture
   * 16:00-25:00 Hackathon
 * 2021-11-10
+  * 14:00-16:00 Lecture
   * 16:00-25:00 Hackathon
 * 2021-11-11
+  * 14:00-16:00 Lecture
   * 16:00-25:00 Hackathon
 * 2021-11-12
+  * 14:00-16:00 Lecture
   * 16:00-25:00 Hackathon
 
