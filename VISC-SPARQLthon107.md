@@ -1,6 +1,6 @@
 ## Slack #var-meeting より
 
-* 2021-07-01
+### 2021-07-01
 
 Toshiaki Katayama  03:47
 
@@ -10,7 +10,7 @@ Toshiaki Katayama  03:47
 ```
 採択されましたー。
 
-* 2021-08-05
+### 2021-08-05
 
 Toshiaki Katayama  18:27
 
