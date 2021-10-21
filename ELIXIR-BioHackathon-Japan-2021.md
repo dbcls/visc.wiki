@@ -1,5 +1,3 @@
-## ELIXIR BioHackathon Japan 2021
-
 * Dates: 2021-11-08 ~ 2021-11-12
 * Place: Conference room @ Hakone, Sizuoka, Japan
 * Official web site: https://biohackathon-europe.org/projects.html
