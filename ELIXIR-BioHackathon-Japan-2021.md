@@ -39,8 +39,8 @@
 
 Hands-on lecture covering the following topics will be given by Satoh (2hrs/each day)
 
-* Develop environment for the converter
+* Preparation of the development environment
 * Detailed architecture of the converter
 * Extention to the converter
-* Workflow development of the converter
+* Workflow development
 
