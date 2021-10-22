@@ -4,9 +4,9 @@ UNION を多用した冗長なものになるという問題があった。
 
 このため、gvo にショートカットとなる predicate を追加することで範囲検索用のインデックスを追加する。
 
-* gvo:lft (gte; Greater than or equal)
+* `gvo:lft` (gte; Greater than or equal)
   * left-most position of the variant
-* gvo:rgt (lte; Less than or equal)
+* `gvo:rgt` (lte; Less than or equal)
   * right-most position of the variant
 
 ## Examples
@@ -24,7 +24,7 @@ UNION を多用した冗長なものになるという問題があった。
   faldo:location [...snip...]
 ```
 
-※同じポジションを lft, rgt に割り当てる
+※同じポジションを `lft`, `rgt` に割り当てる
 
 ### MNV
 
@@ -66,7 +66,7 @@ UNION を多用した冗長なものになるという問題があった。
 ```
 
 ※500と501の間に挿入があるとき、501〜600の範囲検索では含まれないが、500〜600の範囲検索では含まれる
-（という境界条件でよければ lft, rgt を入れ替えるといったトリッキーなことをする必要はないことを確認）
+（という境界条件でよければ、`Insertion` と `Indel` だけ `lft`, `rgt` を入れ替えるといったトリッキーなことをする必要はないことを確認した）
 
 
 ### Indel
