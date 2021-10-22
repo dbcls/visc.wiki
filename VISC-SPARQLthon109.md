@@ -4,9 +4,9 @@ UNION を多用した冗長なものになるという問題があった。
 
 このため、gvo にショートカットとなる predicate を追加することで範囲検索用のインデックスを追加する。
 
-* gvo:gte (Greater than or equal)
+* gvo:lft (gte; Greater than or equal)
   * left-most position of the variant
-* gvo:lte (Less than or equal)
+* gvo:rgt (lte; Less than or equal)
   * right-most position of the variant
 
 ## Examples
@@ -16,23 +16,23 @@ UNION を多用した冗長なものになるという問題があった。
 ```
 <variant>
   a: gvo:SNV ;
-  gvo:gte 500 ;
-  gvo:lte 500 ;
+  gvo:lft 500 ;
+  gvo:rgt 500 ;
   gvo:chr hco:1 ;
   gvo:ref "A" ;
   gvo:alt "T" ;
   faldo:location [...snip...]
 ```
 
-同じポジションを gte, lte に割り当てる
+※同じポジションを lft, rgt に割り当てる
 
 ### MNV
 
 ```
 <variant>
   a: gvo:MNV ;
-  gvo:gte 501 ;
-  gvo:lte 504 ;
+  gvo:lft 501 ;
+  gvo:rgt 504 ;
   gvo:chr hco:1 ;
   gvo:ref "ATGC" ;
   gvo:alt "TTTT" ;
@@ -44,8 +44,8 @@ UNION を多用した冗長なものになるという問題があった。
 ```
 <variant>
   a: gvo:Deletion ;
-  gvo:gte 501 ;
-  gvo:lte 504 ;
+  gvo:lft 501 ;
+  gvo:rgt 504 ;
   gvo:chr hco:1 ;
   gvo:ref "ATGC" ;
   gvo:alt "" ;
@@ -54,26 +54,27 @@ UNION を多用した冗長なものになるという問題があった。
 
 ### Insertion
 
-他の例では gte <= lte だが、Insertionは逆転させる。
-
 ```
 <variant>
   a: gvo:Insertion ;
-  gvo:gte 501 ;
-  gvo:lte 500 ;
+  gvo:lft 500 ;
+  gvo:rgt 501 ;
   gvo:chr hco:1 ;
   gvo:ref "" ;
   gvo:alt "ATGC" ;
   faldo:location [...snip...] .
 ```
 
+※500と501の間に挿入があるとき、501〜600の範囲検索では含まれないが、500〜600の範囲検索では含まれる
+
+
 ### Indel
 
 ```
 <variant>
   a: gvo:Indel ;
-  gvo:gte 501 ;
-  gvo:lte 504 ;
+  gvo:lft 501 ;
+  gvo:rgt 504 ;
   gvo:chr hco:1 ;
   gvo:ref "ATGC" ;
   gvo:alt "GG" ;
