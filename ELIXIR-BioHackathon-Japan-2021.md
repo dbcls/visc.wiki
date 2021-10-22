@@ -37,10 +37,10 @@
 
 ### Lectures
 
-佐藤講師によるオンサイト技術指導を予定しています（各日２時間）
+Hands-on lecture covering the following topics will be given by Satoh (2hrs/each day)
 
-* VCFコンバータの開発環境構築
-* VCFコンバータの設計詳細
-* VCFコンバータの拡張開発
-* VCFコンバータのワークフロー開発
+* Develop environment for the converter
+* Detailed architecture of the converter
+* Extention to the converter
+* Workflow development of the converter
 
