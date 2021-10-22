@@ -82,6 +82,10 @@ UNION を多用した冗長なものになるという問題があった。
   faldo:location [...snip...] .
 ```
 
+## VG RDF の RDF-config
+
+* https://github.com/dbcls/rdf-config/tree/master/config/vg
+
 ## VG RDF による SV の表現
 
 例：[dupINVdup](https://docs.google.com/presentation/d/1Bd-RcRr7ug3UfSWJzj4ArfTT4CEgL7B2I4VzMqr8Iss/edit#slide=id.gaa54205b81_2_47) ([VCF](https://github.com/dbcls/visc/blob/main/variant-rdf-spec/SV/gnomad/gnomAD-SV_v2.1_CPX_1_8-CPX_TYPE_dupINVdup.vcf))
