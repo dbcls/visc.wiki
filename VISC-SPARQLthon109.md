@@ -94,5 +94,28 @@ UNION を多用した冗長なものになるという問題があった。
 
 1	2988393	gnomAD-SV_v2.1_CPX_1_8	N	<CPX>	999	PASS	END=3145676;SVTYPE=CPX;SVLEN=157283;ALGORITHMS=delly;BOTHSIDES_SUPPORT;CPX_INTERVALS=DUP_1:2988393-2996554,INV_1:2988393-3145676,DUP_1:2998372-3145676;CPX_TYPE=dupINVdup;EVIDENCE=SR;PROTEIN_CODING__DUP_LOF=PRDM16;PROTEIN_CODING__LOF=PRDM16;AN=21694;AC=1;AF=4.6e-05;N_BI_GENOS=10847;N_HOMREF=10846;N_HET=1;N_HOMALT=0;...
 
+### GFA → RDF のマッピング
+
+* S (Segment) → vg:Node
+  * 1: S
+  * 2: Name番号 → URI
+  * 3: Sequence配列 → rdf:value
+* L (Link) → linksXXXToYYY
+  * 1: L
+  * 2: From (SegmentのName番号)
+  * 3: +|- (Segmentの向き)
+  * 4: To (SegmentのName番号)
+  * 5: +|- (Segmentの向き)
+  * 6: Overlap (CIGAR文字列)
+    * \*|([0-9]+[MIDNSHPX=])+
+    * Optional CIGAR string describing overlap
+* P (Path) → vg:Path
+  * 1: P
+  * 2: PathName (Pathの名前) → URI
+  * 3: SegmentNames (カンマ区切りのSegmentのName番号のリスト+/-つき） → Path上のStepのrankで並んだNodeリスト
+  * 4: Overlaps (CIGAR文字列のリスト)
+    * \*|([0-9]+[MIDNSHPX=])+
+    * Optional comma-separated list of CIGAR strings
+
 
 
