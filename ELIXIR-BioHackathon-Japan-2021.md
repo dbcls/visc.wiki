@@ -4,14 +4,14 @@
 
 ### Projects and members
 
-* [Project 23](https://github.com/elixir-europe/bioHackathon-projects-2021/tree/main/projects/23)
+* [Project 31](https://github.com/elixir-europe/bioHackathon-projects-2021/tree/main/projects/31)
   * Toshiaki Katayama (DBCLS)
   * Shuichi Kawashima (DBCLS)
   * Yuki Moriya (DBCLS)
   * Takatomo Fujisawa (NIG)
   * Mayumi Kamada (Kyoto U)
   * Daisuke Satoh (Lifematics)
-* [Project 31](https://github.com/elixir-europe/bioHackathon-projects-2021/tree/main/projects/31)
+* [Project 23](https://github.com/elixir-europe/bioHackathon-projects-2021/tree/main/projects/23)
   * Tazro Ohta (DBCLS)
   * Hirotaka Suetake (U Tokyo)
   * Tomoya Tanjo (NIG)
