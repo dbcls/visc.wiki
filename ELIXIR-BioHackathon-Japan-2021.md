@@ -1,5 +1,5 @@
 * Dates: 2021-11-08 ~ 2021-11-13
-* Place: Conference room @ Hakone, Sizuoka, Japan
+* Place: Chalet Itomic @ Hakone, Sizuoka, Japan
 * Official web site: https://biohackathon-europe.org/projects.html
 
 ### Projects and members
