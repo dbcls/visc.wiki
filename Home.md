@@ -1,6 +1,6 @@
 Welcome to the VISC Wiki!
 
-* Variant Information Standardization Collegium
+* Variant Information Standardization Collegium (VISC)
 * バリアント情報標準化研究会
 
 ## Meetings
