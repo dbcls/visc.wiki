@@ -1,5 +1,8 @@
 Welcome to the VISC Wiki!
 
+* Variant Information Standardization Collegium
+* バリアント情報標準化研究会
+
 ## Meetings
 
 * [[VISC1]] 2021-01-05 ~ 2021-01-07 @ Sakan, Sendai, Miyagi, Japan
