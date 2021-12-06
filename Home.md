@@ -11,6 +11,7 @@ Welcome to the VISC Wiki!
 * [[VISC-SPARQLthon107]] 2021-08-05 ~ 2021-08-06 @ Online
 * [[VISC-SPARQLthon109]] 2021-10-21 ~ 2021-10-22 @ Kashiwa, Chiba, Japan
 * [[ELIXIR BioHackathon Japan 2021]] 2021-11-08 ~ 2021-11-12 @ Hakone, Kanagawa, Japan
+* [[VISC2]] 2022-01-07 ~ 2022-01-09 @ ???, Japan
 
 ## Assets
 
