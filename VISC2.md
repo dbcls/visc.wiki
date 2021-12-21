@@ -2,7 +2,7 @@
 
 Variant Information Standardization Collegium (VISC) #2
 
-* 日程： 第1回 バリアント情報標準化研究会  1/7 (金)午後 〜 9(日) 午前
+* 日程： 第1回 バリアント情報標準化研究会 2022年1月7日(金)午後 〜 9日(日) 午前
 * 場所： [たちばなや](https://www.tachibanaya.jp/) （山形県・鶴岡市）
 * 参加費： なし
 
