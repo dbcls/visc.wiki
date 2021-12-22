@@ -43,16 +43,17 @@ Variant Information Standardization Collegium (VISC) #2
 
 ## 参加者
 
-* DBCLS: 片山・川島・守屋
+* DBCLS: 片山・川島・守屋・三橋
+* NBDC: 豊岡
 * ToMMo: 荻島
 * 東大: 笠原
-* がんセ: 白石
+* がんセ: 白石・山下
 * 京大: 鎌田
 * DDBJ: 藤澤
 * NCGM: 河合
-* XXX: YYY
+* LM: 佐藤
 
 
 ## リモート参加者
 
-* XXX: YYY
+* NBDC: 川嶋
