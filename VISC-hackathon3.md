@@ -3,12 +3,12 @@
 Variant Information Standardization Collegium (VISC) hackathon #3
 
 * 日程： 2022/3/19(土) 〜 21(月)
-* 場所： 東北大学（仮)
+* 場所： 東北大学（仙台市)
 * 参加費： なし
 
 ## 開催趣旨
 
-現在、国内のゲノム変異のデータベース（NBDC/DBCLS の TogoVar、京大の MGeND、遺伝研の JVar など）を中心にバリアント情報の RDF 標準化が進んできています。
+VISCでは、国内のゲノム変異のデータベース（NBDC/DBCLS の TogoVar、京大の MGeND、遺伝研の JVar など）を中心にバリアント情報の標準化を進めてきています。
 このミニハッカソンでは、リファレンスとなる SV を含む日本人のバリアント情報のデータ共有のための議論・開発を行います。
 
 ## Program
