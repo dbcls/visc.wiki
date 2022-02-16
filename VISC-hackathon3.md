@@ -26,7 +26,7 @@ Variant Information Standardization Collegium (VISC) hackathon #3
 
 ### 検討内容
 
-* 共有フォルダ [Google drive](https://drive.google.com/drive/folders/16zhPUH5cXKrySqaNkvr1hrR8k-ndOsRV?usp=sharing) ([VISC1](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing), [VISC-hackathon1](https://drive.google.com/drive/folders/1XYnRAJnMweRBISJTbshYrx0Bevbl-T2M?usp=sharing), [VISC-hackathon2](https://drive.google.com/drive/folders/1rcKwN5MDAx44vetWX7jXQgxpHVKosVz0?usp=sharing), [VISC2](https://drive.google.com/drive/folders/1rcKwN5MDAx44vetWX7jXQgxpHVKosVz0?usp=sharing), [VISC-hackathon3](https://drive.google.com/drive/folders/1_2c5Og9aGcbYcqzxEe-uPCVQFhbMOSCM?usp=sharing))
+* 共有フォルダ ([VISC1](https://drive.google.com/drive/folders/1lJv1rGz09GLntAKv3hoVtu9bSzw3R0qY?usp=sharing), [VISC-hackathon1](https://drive.google.com/drive/folders/1XYnRAJnMweRBISJTbshYrx0Bevbl-T2M?usp=sharing), [VISC-hackathon2](https://drive.google.com/drive/folders/1rcKwN5MDAx44vetWX7jXQgxpHVKosVz0?usp=sharing), [VISC2](https://drive.google.com/drive/folders/1rcKwN5MDAx44vetWX7jXQgxpHVKosVz0?usp=sharing), [VISC-hackathon3](https://drive.google.com/drive/folders/1_2c5Og9aGcbYcqzxEe-uPCVQFhbMOSCM?usp=sharing))
 
 ### 関連資料
 
