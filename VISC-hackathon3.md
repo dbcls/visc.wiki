@@ -35,10 +35,10 @@ VISCでは、国内のゲノム変異のデータベース（NBDC/DBCLS の Togo
 ## 参加者
 
 * DBCLS: 片山・川島・守屋
-* MGeND: TBC
+* MGeND: 鎌田
 * JVar: 藤澤
 * TogoVar: 佐藤
 * ToMMo: 荻島
-* NCGM： TBC
+
 
 
