@@ -34,7 +34,7 @@ VISCでは、国内のゲノム変異のデータベース（NBDC/DBCLS の Togo
 
 ## アクセス
 
-[佐勘](https://www.hotel-sakan.com/access/)
+* [佐勘](https://www.hotel-sakan.com/access/)
 3月19日 (土) 11：05 仙台駅東口乗降場発 12：00 佐勘着
 
 ## 参加者
