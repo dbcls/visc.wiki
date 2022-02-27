@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) hackathon #3
 
 * 日程： 2022/3/19(土) 〜 21(月)
-* 場所： 東北大学 / 佐勘 （仙台市)
+* 場所： 佐勘 （仙台市)
 * 参加費： なし
 
 ## 開催趣旨
