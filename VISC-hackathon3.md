@@ -2,6 +2,8 @@
 
 Variant Information Standardization Collegium (VISC) hackathon #3
 
+3/16 23:36に発生した地震のため、会場使用不可、東北新幹線運休ということで、残念ながらキャンセル（延期）となりました。
+
 * 日程： 2022/3/19(土) 〜 21(月)
 * 場所： 佐勘 （仙台市)
 * 参加費： なし
