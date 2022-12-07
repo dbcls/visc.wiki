@@ -13,6 +13,7 @@ Welcome to the VISC Wiki!
 * [[ELIXIR BioHackathon Japan 2021]] 2021-11-08 ~ 2021-11-12 @ Hakone, Kanagawa, Japan
 * [[VISC2]] 2022-01-07 ~ 2022-01-09 @ Atsumi, Yamagata, Japan
 * <s>[[VISC-hackathon3]] 2022-03-19 ~ 2022-03-21 @  Sendai, Miyagi, Japan</s> Cancelled
+* [[VISC3]] 2023-01-25 ~ 2023-01-31 @ Yuda, Yamaguchi, Japan
 
 ## Assets
 
