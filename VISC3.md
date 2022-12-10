@@ -43,7 +43,6 @@ Variant Information Standardization Collegium (VISC) #3
 ## 参加者
 
 * DBCLS: 片山・川島・守屋・三橋
-* 富山国際大: 豊岡
 * ToMMo: 荻島
 * 東大: 笠原
 * がんセ: 白石・山下
