@@ -46,10 +46,12 @@ Variant Information Standardization Collegium (VISC) #3
 * がんセ: 白石・山下
 * 京大: 鎌田・小島
 * DDBJ: 藤澤
-* NCGM: 河合
 * カモノハシ: 佐藤
-
+* PENQE: 永野 (1/7〜)
 
 ## リモート参加者
 
+* NCGM: 河合
 * NBDC: 川嶋
+* 富山国際大: 豊岡
+
