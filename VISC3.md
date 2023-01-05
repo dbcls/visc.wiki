@@ -6,8 +6,6 @@ Variant Information Standardization Collegium (VISC) #3
 * 場所： [松政](https://www.matsumasa.jp/) （山口県・山口市）
 * 参加費： なし
 
-会期中1月7日の午前に[YCAM山口情報芸術センター](https://www.ycam.jp/)に訪問予定です。
-
 ## 開催趣旨
 
 [第1回](VISC1)、[第2回](VISC2)に引き続き、今年度の進展および情報共有のため、第3回バリアント情報標準化研究会を開催します。本年度は構造多型(SV)のMGeNDおよびTogoVarへの収載とその利活用を中心に、VRS/SPDIなどの動向などを含めた議論ができればと思います。
@@ -20,7 +18,7 @@ Variant Information Standardization Collegium (VISC) #3
   * 13:00-16:00 開催趣旨説明、本年度進捗報告
   * 16:00-19:00 課題整理
 * 1月7日 (土)
-  * 10:00-12:00 YCAM連携訪問
+  * 10:00-12:00 [YCAM山口情報芸術センター](https://www.ycam.jp/)連携訪問
   * 13:00-19:00 バリアント表現の標準化、多様なゲノムデータに対応する技術
 * 1月8日 (日)
   * 09:00-11:00 標準化のまとめと今後のTODO整理
