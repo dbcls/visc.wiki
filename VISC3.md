@@ -42,7 +42,6 @@ Variant Information Standardization Collegium (VISC) #3
 
 * DBCLS: 片山・川島・守屋・三橋
 * ToMMo: 荻島
-* 東大: 笠原
 * がんセ: 白石・山下
 * 京大: 鎌田・小島
 * DDBJ: 藤澤
@@ -51,6 +50,7 @@ Variant Information Standardization Collegium (VISC) #3
 
 ## リモート参加者
 
+* 東大: 笠原
 * NCGM: 河合
 * NBDC: 川嶋
 * 富山国際大: 豊岡
