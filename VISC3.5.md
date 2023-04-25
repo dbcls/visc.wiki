@@ -1,6 +1,6 @@
 ## バリアント情報標準化研究会 SV workshop
 
-Variant Information Standardization Collegium (VISC) 3.5 SV workshop
+Variant Information Standardization Collegium (VISC) SV workshop
 
 * 日程：2023/5/11(木) 〜 13(土)
 * 場所： [奥琵琶湖 四季亭](https://www.airbnb.jp/rooms/43071075) Airbnb（滋賀県・高島市海津）
