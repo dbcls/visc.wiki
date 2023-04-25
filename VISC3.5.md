@@ -1,4 +1,4 @@
-## バリアント情報標準化研究会 VISC3.5 SV workshop
+## バリアント情報標準化研究会 SV workshop
 
 Variant Information Standardization Collegium (VISC) 3.5 SV workshop
 
