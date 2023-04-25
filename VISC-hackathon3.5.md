@@ -28,8 +28,8 @@ JVar/TogoVar/MGeNDでは構造変異SVの収載を予定しています。これ
 
 ## 参加者
 
-* TogoVar: 片山・川島・守屋・川嶋・三橋(DBCLS)・佐藤(5/11-12)
+* TogoVar: 片山・川島・守屋・川嶋・三橋(DBCLS)・佐藤(カモノハシ・5/11-12)
 * MGeND: 河合(NCGM)・鎌田(京大)
-* JVar: 藤澤(NIG)・八谷(5/12-13)
-* TogoVar: 佐藤（5/11-12)
-* ToMMo: 荻島
+* JVar: 藤澤(NIG)・八谷(GAJ・5/12-13)
+* JoGo: 長崎(九大)
+* ToMMo: 荻島(東北大)
