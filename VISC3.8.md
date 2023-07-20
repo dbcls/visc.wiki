@@ -9,8 +9,6 @@ Variant Information Standardization Collegium (VISC) #3.8
 
 ## 議題
 
-各自追記ください
-
 * VISC3.8メモ [Google docs](https://docs.google.com/document/d/1B2LQgsCYO5jQOqt2nJby8ZNUOBwnb4hhzFZjhgEmyyw/edit?usp=sharing)
 
 ## 資料
