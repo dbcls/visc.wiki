@@ -22,6 +22,7 @@ Variant Information Standardization Collegium (VISC) #3.8
 * DBCLS: 片山
 * NCC: 白石
 * NCGM: 河合
+* ToMMo: 荻島
 
 ## リモート参加者
 
