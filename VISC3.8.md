@@ -1,0 +1,29 @@
+## バリアント情報標準化研究会 VISC3.8
+
+Variant Information Standardization Collegium (VISC) #3.8
+
+* 日程： 2023年8月11日(金) 10:00〜17:00
+* 場所： [国立がん研究センター 築地キャンパス](https://www.ncc.go.jp/jp/about/access/)
+  * リモート参加希望者があれば [Zoom](to be prepared) 中継します
+* 参加費： なし
+
+## 議題
+
+各自追記ください
+
+* [VISC3.8](https://docs.google.com/document/d/1B2LQgsCYO5jQOqt2nJby8ZNUOBwnb4hhzFZjhgEmyyw/edit?usp=sharing)
+
+## 資料
+
+* 共有フォルダ [Google drive](https://drive.google.com/drive/folders/1-h9n3c5HIHODwjVNf-mOsE32OMcMhypn?usp=sharing)
+
+## 参加者
+
+各自追記ください
+
+* DBCLS: 片山
+* NCC: 白石
+
+## リモート参加者
+
+各自追記ください
