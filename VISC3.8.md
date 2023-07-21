@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) #3.8
 
 * 日程： 2023年8月11日(金) 10:00〜17:00
-* 場所： [国立がん研究センター 築地キャンパス](https://www.ncc.go.jp/jp/about/access/)
+* 場所： [国立がん研究センター 築地キャンパス](https://www.ncc.go.jp/jp/about/access/) (仮)
   * リモート参加希望者があれば [Zoom](to be prepared) 中継します
 * 参加費： なし
 
