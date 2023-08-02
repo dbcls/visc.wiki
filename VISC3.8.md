@@ -19,12 +19,10 @@ Variant Information Standardization Collegium (VISC) #3.8
 
 各自追記ください
 
-* DBCLS: 片山
+* DBCLS: 片山, 川嶋, 三橋
 * NCC: 白石
 * NCGM: 河合
 * ToMMo: 荻島
-* DBCLS: 川嶋
-* DBCLS: 三橋
 
 ## リモート参加者
 
