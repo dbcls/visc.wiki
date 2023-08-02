@@ -23,6 +23,7 @@ Variant Information Standardization Collegium (VISC) #3.8
 * NCC: 白石
 * NCGM: 河合
 * ToMMo: 荻島
+* KMNHS: 佐藤
 
 ## リモート参加者
 
