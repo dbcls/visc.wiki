@@ -24,6 +24,7 @@ Variant Information Standardization Collegium (VISC) #3.8
 * NCGM: 河合
 * ToMMo: 荻島
 * KMNHS: 佐藤
+* DDBJ: 藤澤、丹生
 
 ## リモート参加者
 
