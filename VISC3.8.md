@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) #3.8
 
 * 日程： 2023年8月11日(金) 10:00〜17:00
-* 場所： [国立国際医療研究センター](https://www.ncgm.go.jp/access/)
+* 場所： [国立国際医療研究センター](https://www.ncgm.go.jp/access/) 中会議室 内線2822
   * [Zoom](https://us02web.zoom.us/j/87588401116?pwd=Qit5cXJFKzAxZXFQalZYeHNZVEF1dz09)
 * 参加費： なし
 
