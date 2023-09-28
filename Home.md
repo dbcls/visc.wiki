@@ -16,6 +16,7 @@ Welcome to the VISC Wiki!
 * [[VISC3]] 2023-01-06 ~ 2023-01-08 @ Yuda, Yamaguchi, Japan
 * [[VISC-hackathon3.5]] 2023-05-11 ~ 2023-05-13 @ Okubiwako, Shiga, Japan
 * [[VISC3.8]] 2023-08-11 @ NCGM, Tokyo, Japan
+* [[VISC3.10]] 2023-10-17 ~ 2023-10-18 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
