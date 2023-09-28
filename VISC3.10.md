@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) #3.10
 
 * 日程： 2023年10月17日(火)〜18日(水) 10:00〜17:00
-* 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/f/47904/HOSPTAL_Jp.pdf) ウエストウイング棟 8F 801室 (地図17番の建物)
+* 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/ja/campus/hospital/) ウエストウイング棟 8F 801室 (地図17番の建物)
 * 参加費： なし
 
 ## 議題
