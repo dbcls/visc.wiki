@@ -7,7 +7,7 @@ Welcome to the VISC Wiki!
 
 * [[VISC1]] 2021-01-05 ~ 07 @ Sakan, Sendai, Miyagi, Japan
 * [[VISC-hackathon1]] 2021-02-18 ~ 20 @ Marukoma, Chitose, Hokkaido, Japan
-* [[VISC-hackathon2]] 2021-06-23 ~ 26 @ Kyoto, Japan
+* [[VISC-hackathon2]] 2021-06-23 ~ 26 @ Kamogawa, Kyoto, Japan
 * [[VISC-SPARQLthon107]] 2021-08-05 ~ 06 @ Online
 * [[VISC-SPARQLthon109]] 2021-10-21 ~ 22 @ Kashiwa, Chiba, Japan
 * [[ELIXIR BioHackathon Japan 2021]] 2021-11-08 ~ 12 @ Hakone, Kanagawa, Japan
