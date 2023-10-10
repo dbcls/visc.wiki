@@ -32,8 +32,6 @@ Variant Information Standardization Collegium (VISC) #4
 
 ### 関連資料
 
-* [VRS](https://doi.org/10.1016/j.xgen.2021.100027)
-* [SPDI](https://doi.org/10.1093/bioinformatics/btz856)
 
 ## 参加者
 
