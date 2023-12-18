@@ -39,6 +39,7 @@ Variant Information Standardization Collegium (VISC) #4
 * ToMMo: 荻島
 * GAJ: 八谷
 * KMNHS: 佐藤
+* NCGM: 河合
 
 ## リモート参加者
 
