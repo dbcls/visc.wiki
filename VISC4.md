@@ -37,6 +37,7 @@ Variant Information Standardization Collegium (VISC) #4
 
 * DBCLS: 片山
 * ToMMo: 荻島
+* GAJ: 八谷
 
 ## リモート参加者
 
