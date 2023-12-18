@@ -38,6 +38,7 @@ Variant Information Standardization Collegium (VISC) #4
 * DBCLS: 片山, 川島
 * ToMMo: 荻島
 * GAJ: 八谷
+* KMNHS: 佐藤
 
 ## リモート参加者
 
