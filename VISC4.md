@@ -35,7 +35,7 @@ Variant Information Standardization Collegium (VISC) #4
 
 ## 参加者
 
-* DBCLS: 片山
+* DBCLS: 片山, 川島
 * ToMMo: 荻島
 * GAJ: 八谷
 
