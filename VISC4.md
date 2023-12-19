@@ -41,6 +41,7 @@ Variant Information Standardization Collegium (VISC) #4
 * KMNHS: 佐藤
 * NCGM: 河合
 * NCC: 白石
+* RIKEN: 高田
 
 ## リモート参加者
 
