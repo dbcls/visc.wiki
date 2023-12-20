@@ -42,6 +42,7 @@ Variant Information Standardization Collegium (VISC) #4
 * NCGM: 河合
 * NCC: 白石
 * RIKEN: 高田
+* DDBJ: 藤澤
 
 ## リモート参加者
 
