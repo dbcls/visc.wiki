@@ -1,4 +1,4 @@
-## 第4回バリアント情報標準化研究会
+* ## 第4回バリアント情報標準化研究会
 
 Variant Information Standardization Collegium (VISC) #4
 
@@ -43,7 +43,7 @@ Variant Information Standardization Collegium (VISC) #4
 * NCC: 白石
 * RIKEN: 高田
 * DDBJ: 藤澤
-
+* 京都大: 鎌田
 ## リモート参加者
 
 
