@@ -40,10 +40,11 @@ Variant Information Standardization Collegium (VISC) #4
 * GAJ: 八谷
 * KMNHS: 佐藤
 * NCGM: 河合
-* NCC: 白石
+* NCC: 白石, 山下
 * RIKEN: 高田
 * DDBJ: 藤澤
 * 京都大: 鎌田
+
 ## リモート参加者
 
 
