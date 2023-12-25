@@ -47,5 +47,6 @@ Variant Information Standardization Collegium (VISC) #4
 
 ## リモート参加者
 
+* DBCLS: 川嶋
 
 
