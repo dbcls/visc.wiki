@@ -24,7 +24,7 @@ Variant Information Standardization Collegium (VISC) #4
   * 09:00-11:00 標準化のまとめと今後のTODO整理
   * 11:00-12:00 ラップアップ、リモート会議
 
-必要なタイミングでリモート参加者との [Zoom](to be prepared) 会議も行う可能性があります。
+必要なタイミングでリモート参加者との [Zoom](https://us02web.zoom.us/j/84679906361?pwd=Q0VMWXVhTDl6VVp6dHVBRm90elVSdz09) 会議を行います。
 
 ## 資料
 
