@@ -31,7 +31,7 @@ Variant Information Standardization Collegium (VISC) #4
 ### 検討内容
 
 * 共有フォルダ [Google drive](https://drive.google.com/drive/folders/1d8TX2wW_78yD2ZU8Epgca7GH-iF2cyIz?usp=sharing)
-* スライド [進捗報告・ラップアップ](to be prepared)
+* スライド [進捗報告・ラップアップ](https://docs.google.com/presentation/d/1Rn_na7dA-6h1IoPYtxKQhfevPTKa0GGPpVPcSaxYfVw/edit)
 
 ### 関連資料
 
