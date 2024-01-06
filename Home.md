@@ -18,6 +18,7 @@ Welcome to the VISC Wiki!
 * [[VISC3.8]] 2023-08-11 @ NCGM, Tokyo, Japan
 * [[VISC3.10]] 2023-10-17 ~ 18 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC4]] 2024-01-05 ~ 07 @ Sendai, Miyagi, Japan
+* [[VISC4.2]] 2024-02-13 ~ 14 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
