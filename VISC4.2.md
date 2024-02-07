@@ -2,7 +2,7 @@
 
 Variant Information Standardization Collegium (VISC) #4.2
 
-* 日程： 2024年2月13日(火)〜14日(水) 10:00〜17:00
+* 日程： 2024年2月13日 10:00〜19:00,2月14日(水) 10:00〜18:00
 * 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/ja/campus/hospital/) ウエストウイング棟 8F 814, 815, (816?) セミナー室 ([地図](https://www.kyushu-u.ac.jp/f/52518/HOSPTAL_Jp.pdf)17番の建物)
 * 参加費： なし
 
