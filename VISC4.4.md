@@ -10,6 +10,7 @@ Variant Information Standardization Collegium (VISC) #4.4
 
 JoGoの公開日本人ゲノムサンプルを用いて、ロングリードを使った遺伝子グラフを作成、アノテーションを行う。
 
+* VISC4.4メモ [Google docs](https://docs.google.com/document/d/1_tI3pllbtKdfXwh90JXg5MZ05Z-mmJ9RWIZSAXKTUaM/edit?usp=sharing)
 * VISC4.2メモ [Google docs](https://docs.google.com/document/d/1xg-xjJwJ5JOhnFTfLHHiVrlxqpWRlO7ZM1Qk9sK6bb4/edit?usp=sharing)
 * VISC3.10メモ [Google docs](https://docs.google.com/document/d/175iZVTba0K7rQl8OHsZMBufn6uEcQI-aAjLcryUfJYQ/edit?usp=sharing)
 
