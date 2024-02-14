@@ -15,6 +15,7 @@ JoGoの公開日本人ゲノムサンプルを用いて、ロングリードを�
 
 ## 資料
 
+* VISC4.4共有フォルダ [Google drive](https://drive.google.com/drive/folders/1u8K9D80hSncdJtq3a48j1HgSzX6Mqqlz?usp=sharing)
 * VISC4.2共有フォルダ [Google drive](https://drive.google.com/drive/folders/1n98sLQxPX94oBOlHIqHpoh5up05XonbF?usp=sharing)
 * VISC3.10共有フォルダ [Google drive](https://drive.google.com/drive/folders/1s3FuBmZdM9nbfWsLPXkW5QCbDI0lH-G6?usp=sharing)
 
