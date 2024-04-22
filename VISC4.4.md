@@ -3,7 +3,7 @@
 Variant Information Standardization Collegium (VISC) #4.4
 
 * 日程： 2024年4月22日（月) 10:00〜19:00, 4月23日(火) 10:00〜18:00
-* 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/ja/campus/hospital/) ウエストウイング棟 8F 814, 815, (816?) セミナー室 ([地図](https://www.kyushu-u.ac.jp/f/52518/HOSPTAL_Jp.pdf)17番の建物)
+* 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/ja/campus/hospital/) ウエストウイング棟 8F 814, 815, (816?) セミナー室 ([地図](https://www.kyushu-u.ac.jp/f/52518/HOSPTAL_Jp.pdf)17番の建物、渡り廊下の下の入口)
 * 参加費： なし
 
 ## 議題
