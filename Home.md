@@ -21,6 +21,7 @@ Welcome to the VISC Wiki!
 * [[VISC4.2]] 2024-02-13 ~ 14 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC4.4]] 2024-04-22 ~ 23 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC4.6]] 2024-06-17 ~ 18 @ Kyushu Univ, Fukuoka, Japan
+* [[VISC4.9]] 2024-09-11 ~ 12 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
