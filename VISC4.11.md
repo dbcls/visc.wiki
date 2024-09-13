@@ -10,7 +10,7 @@ Variant Information Standardization Collegium (VISC) #4.11
 
 JoGoの公開日本人ゲノムサンプルを用いて、ロングリードを使った遺伝子グラフを作成、アノテーションを行う。
 
-* VISC4.11メモ [Google docs]()
+* VISC4.11メモ [Google docs](https://docs.google.com/document/d/1fZ1ucFesNfFDi6QegsAfyGGR5wNruP-9879I3-K58Ck/edit?usp=sharing)
 * VISC4.9メモ [Google docs](https://docs.google.com/document/d/1ALwXbWsaxBA-LWtMRGWyATppXgc4gL8bd9RwqLtaQwU/edit?usp=sharing)
 * VISC4.6メモ [Google docs](https://docs.google.com/document/d/1KlNPvnuYD81IQTN5pHplM9L6FmCITCtZNhW6P6ie5aI/edit?usp=sharing)
 * VISC4.4メモ [Google docs](https://docs.google.com/document/d/1_tI3pllbtKdfXwh90JXg5MZ05Z-mmJ9RWIZSAXKTUaM/edit?usp=sharing)
@@ -19,7 +19,7 @@ JoGoの公開日本人ゲノムサンプルを用いて、ロングリードを�
 
 ## 資料
 
-* VISC4.11共有フォルダ [Google drive]()
+* VISC4.11共有フォルダ [Google drive](https://drive.google.com/drive/folders/13XGFdhmEn5re2yKyXxO0B9logQoQrdi5?usp=sharing)
 * VISC4.9共有フォルダ [Google drive](https://drive.google.com/drive/folders/1rZi9YTgYHRXPt_ncCUWIKr6ylKSPGy5x?usp=sharing)
 * VISC4.4共有フォルダ [Google drive](https://drive.google.com/drive/folders/1en1QPO6cDEmEFBkyLobYRpv3g1s-rCk_?usp=drive_link)
 * VISC4.4共有フォルダ [Google drive](https://drive.google.com/drive/folders/1u8K9D80hSncdJtq3a48j1HgSzX6Mqqlz?usp=sharing)
