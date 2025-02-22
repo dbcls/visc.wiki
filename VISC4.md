@@ -1,4 +1,4 @@
-* ## 第4回バリアント情報標準化研究会
+## 第4回バリアント情報標準化研究会
 
 Variant Information Standardization Collegium (VISC) #4
 
