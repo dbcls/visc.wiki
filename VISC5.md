@@ -2,7 +2,7 @@
 
 Variant Information Standardization Collegium (VISC) #5
 
-* 日程： 2025年4月13日(日)午後 〜 15日(月)午前
+* 日程： 2025年4月13日(日)〜15日(火)
 * 場所： [奥琵琶湖 四季亭](https://www.airbnb.jp/rooms/43071075) Airbnb（滋賀県・高島市海津）
 * 参加費： なし
 
