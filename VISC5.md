@@ -8,7 +8,7 @@ Variant Information Standardization Collegium (VISC) #5
 
 ## 開催趣旨
 
-[第1回](VISC1)、[第2回](VISC2)、[第3回](VISC3)、[第4回](VISC4)に引き続き、今年度の進展および情報共有のため、第4回バリアント情報標準化研究会を開催します。
+[第1回](VISC1)、[第2回](VISC2)、[第3回](VISC3)、[第4回](VISC4)に引き続き、今年度の進展および情報共有のため、第5回バリアント情報標準化研究会を開催します。
 
 ## Program
 
