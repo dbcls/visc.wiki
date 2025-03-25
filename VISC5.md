@@ -51,6 +51,7 @@ Variant Information Standardization Collegium (VISC) #5
 * Masahiro Kasahara
 * Mayumi Kamada
 * Yuichiro Hara
+* Akira Kinjo
 
 ## リモート参加者
 
