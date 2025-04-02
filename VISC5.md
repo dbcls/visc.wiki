@@ -46,7 +46,7 @@ Variant Information Standardization Collegium (VISC) #5
 * 永野朗夫
 * Shuichi Kawashima
 * Takatomo Fujisawa
-* 高田
+* 高田豊行
 * Nobutaka Mitsuhashi
 * Masahiro Kasahara
 * Mayumi Kamada
