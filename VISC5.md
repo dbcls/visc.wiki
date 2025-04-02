@@ -40,7 +40,7 @@ Variant Information Standardization Collegium (VISC) #5
 * Daisuke Satoh
 * Yuki Moriya
 * 川嶋実苗
-* Tsuyoshi Hachiya
+* Tsuyoshi Hachiya　4/13夜の到着予定
 * Yuichi Shiraishi
 * mana
 * 永野朗夫
