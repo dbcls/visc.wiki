@@ -42,7 +42,7 @@ Variant Information Standardization Collegium (VISC) #5
 * 川嶋実苗
 * Tsuyoshi Hachiya　4/13夜の到着予定
 * Yuichi Shiraishi
-* mana
+* Masao Nagasaki
 * 永野朗夫
 * Shuichi Kawashima
 * Takatomo Fujisawa
