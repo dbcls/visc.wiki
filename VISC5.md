@@ -35,23 +35,24 @@ Variant Information Standardization Collegium (VISC) #5
 
 ## 参加者
 
-* Toshiaki Katayama
-* 河合洋介
-* Daisuke Satoh
-* Yuki Moriya
-* 川嶋実苗
-* Tsuyoshi Hachiya　4/13夜の到着予定
-* Yuichi Shiraishi
-* Masao Nagasaki
-* 永野朗夫
-* Shuichi Kawashima
-* Takatomo Fujisawa
-* 高田豊行
-* Nobutaka Mitsuhashi
-* Masahiro Kasahara
-* Mayumi Kamada
-* Yuichiro Hara
-* Akira Kinjo
+* 片山俊明 (DBCLS)
+* 河合洋介 (JIHS)
+* 佐藤大輔 (KMNHS)
+* 守屋勇樹 (DBCLS)
+* 川嶋実苗 (DBCLS)
+* 八谷剛 (GAJ)　4/13夜の到着予定
+* 白石友一 (NCC)
+* 長崎正朗 (Kyushu U)
+* 永野朗夫 (PENQE)
+* 川島秀一 (DBCLS)
+* 藤澤貴智 (DDBJ)
+* 高田豊行 (RIKEN)
+* 三橋信孝 (DBCLS)
+* 笠原雅弘 (U Tokyo)
+* 鎌田真由美 (Kitasato U)
+* 原雄一郎 (Kitasato U)
+* 金城玲 (Anima Machina)
+* 黒木陽子 (NCCHD) 4/13-14のみ
 
 ## リモート参加者
 
