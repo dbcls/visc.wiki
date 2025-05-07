@@ -26,6 +26,7 @@ Welcome to the VISC Wiki!
 * (VISC5 2025-01-10 ~ 12 will be rescheduled due to the [Barbados pangenome meeting](https://computationalgenomics.ca/BourqueLab/bellairs2025/))
 * [[VISC5.2]] 2025-02-17 ~ 18 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC5]] 2025-04-13 ~ 15 @ Okubiwako, Shiga, Japan
+* [[VISC5.6]] 2025-06-16 ~ 17 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
