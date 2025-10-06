@@ -27,6 +27,7 @@ Welcome to the VISC Wiki!
 * [[VISC5.2]] 2025-02-17 ~ 18 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC5]] 2025-04-13 ~ 15 @ Okubiwako, Shiga, Japan
 * [[VISC5.6]] 2025-06-16 ~ 17 @ Kyushu Univ, Fukuoka, Japan
+* [[VISC5.10]] 2025-10-29 ~ 30 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
