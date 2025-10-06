@@ -2,7 +2,7 @@
 
 Variant Information Standardization Collegium (VISC) #5.10
 
-* 日程： 2025年10月29日（月) 10:00〜19:00, 10月30日(火) 10:00〜18:00
+* 日程： 2025年10月29日(水)10:00〜19:00, 10月30日(木)10:00〜18:00
 * 場所： [九州大学病院キャンパス](https://www.kyushu-u.ac.jp/ja/campus/hospital/) ウエストウイング棟 8F 814, 815, セミナー室 ([地図](https://www.kyushu-u.ac.jp/f/52518/HOSPTAL_Jp.pdf)17番の建物、渡り廊下の下の入口)
 * 参加費： なし
 
