@@ -1,6 +1,6 @@
 ## 第6回バリアント情報標準化研究会
 
-Variant Information Standardization Collegium (VISC) #5
+Variant Information Standardization Collegium (VISC) #6
 
 * 日程： 2026年2月5日(木)
 * 場所： [ウォーターマークホテル沖縄久米アイランド](https://watermark-hotels.com/kumeisland/) （沖縄県・久米島）
