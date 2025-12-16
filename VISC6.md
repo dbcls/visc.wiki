@@ -34,7 +34,7 @@ Variant Information Standardization Collegium (VISC) #6
 * 佐藤大輔 (KMNHS)
 * 守屋勇樹 (DBCLS)
 * 川嶋実苗 (DBCLS)
-* 八谷剛 (GAJ)
+* ~~八谷剛史 (GAJ)~~　今年は参加できずにすみません！
 * 白石友一 (NCC)
 * 長崎正朗 (Kyushu U)
 * 永野朗夫 (PENQE)
