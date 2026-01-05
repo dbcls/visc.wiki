@@ -33,7 +33,7 @@ Variant Information Standardization Collegium (VISC) #6
 * 河合洋介 (JIHS)
 * 佐藤大輔 (KMNHS)
 * 守屋勇樹 (DBCLS)
-* 川嶋実苗 (DBCLS)
+* ~~川嶋実苗 (DBCLS)~~申し訳ないです>_<！
 * ~~八谷剛史 (GAJ)~~　今年は参加できずにすみません！
 * 白石友一 (NCC)
 * ラウル・マテオス (NCC)
@@ -51,7 +51,7 @@ Variant Information Standardization Collegium (VISC) #6
 
 ## リモート参加者
 
-* ???
+* 川嶋実苗 (DBCLS)
 
 
 
