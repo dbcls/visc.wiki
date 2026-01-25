@@ -48,6 +48,7 @@ Variant Information Standardization Collegium (VISC) #6
 * 原雄一郎 (Kitasato U)
 * 金城玲 (Anima Machina)
 * 黒木陽子 (NCCHD)
+* 荻島創一（ToMMo）
 
 ## リモート参加者
 
