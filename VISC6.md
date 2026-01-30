@@ -52,7 +52,7 @@ Variant Information Standardization Collegium (VISC) #6
 
 ## リモート参加者
 
-* 川嶋実苗 (DBCLS)
+* 川嶋実苗 (DBCLS)午後
 
 
 
