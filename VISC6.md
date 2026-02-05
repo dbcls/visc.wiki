@@ -15,7 +15,7 @@ Variant Information Standardization Collegium (VISC) #6
 * 2月5日 (木)
   * 9:00-19:00 本年度進捗報告・日本人パンゲノム構築・ゲノムグラフ解析・今後の計画
 
-必要なタイミングでリモート参加者との [Zoom](TBA) 会議を行います。
+必要なタイミングでリモート参加者との [Zoom](https://us02web.zoom.us/j/83247388408?pwd=PHwdFhCBOMZYvQljSrEjpKEHpsXe85.1) 会議を行います。
 
 ## 資料
 
