@@ -40,7 +40,7 @@ Variant Information Standardization Collegium (VISC) #6
 * 長崎正朗 (Kyushu U)
 * 永野朗夫 (PENQE)
 * 川島秀一 (DBCLS)
-* 藤澤貴智 (DDBJ)
+* ~~藤澤貴智 (DDBJ)~~ すみません。
 * 高田豊行 (RIKEN)
 * ~~三橋信孝 (DBCLS)~~ 2/12-13のバイオバンク国際対応検討委員会の準備のため、欠席でお願いします。
 * 笠原雅弘 (U Tokyo)
