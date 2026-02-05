@@ -22,7 +22,7 @@ Variant Information Standardization Collegium (VISC) #6
 ### 検討内容
 
 * 共有フォルダ [Google drive](https://drive.google.com/drive/folders/15b4tOlKyuBBZk-HLCNSS7wHc8rFDRpAY?usp=sharing)
-* スライド [進捗報告・ラップアップ](TBA)
+* ドキュメント [Google docs](https://docs.google.com/document/d/1jCZpqkRAj8BJNd9CoZmW9U3IQtLKu-7RfpkjNd7rklA/edit?usp=sharing)
 
 ### 関連資料
 
