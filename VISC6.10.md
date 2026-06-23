@@ -1,4 +1,4 @@
-## バリアント情報標準化研究会 VISC6.6
+## バリアント情報標準化研究会 VISC6.10
 
 Variant Information Standardization Collegium (VISC) #6.10
 
