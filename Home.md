@@ -30,6 +30,7 @@ Welcome to the VISC Wiki!
 * [[VISC5.10]] 2025-10-29 ~ 30 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC6]] 2026-02-05 @ Kume island, Okinawa, Japan
 * [[VISC6.6]] 2026-06-22 ~ 23 @ Kyushu Univ, Fukuoka, Japan
+* [[VISC6.10]] 2026-06-08 ~ 09 @ Kyushu Univ, Fukuoka, Japan
 
 ## Assets
 
