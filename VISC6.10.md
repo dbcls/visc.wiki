@@ -10,7 +10,7 @@ Variant Information Standardization Collegium (VISC) #6.10
 
 JoGoの公開日本人ゲノムサンプルを用いて、ロングリードを使った遺伝子グラフを作成、アノテーションを行う。
 
-* VISC6.10メモ [Google docs](to be prepared)
+* VISC6.10メモ [VISC6.10](https://docs.google.com/document/d/1Nn13g-w-dVOzieF48r8emyYEvN2gRyCK0scOXWuu9eY/edit?tab=t.0)
 
 
 ## 資料
