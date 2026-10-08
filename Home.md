@@ -28,9 +28,11 @@ Welcome to the VISC Wiki!
 * [[VISC5]] 2025-04-13 ~ 15 @ Okubiwako, Shiga, Japan
 * [[VISC5.6]] 2025-06-16 ~ 17 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC5.10]] 2025-10-29 ~ 30 @ Kyushu Univ, Fukuoka, Japan
-* [[VISC6]] 2026-02-05 @ Kume island, Okinawa, Japan
+* [[VISC6]] 2026-02-05 @ Kume island, Okinawa, Japan ([Graph Summit 2026](https://github.com/dbcls/graphsummit/wiki/2026))
 * [[VISC6.6]] 2026-06-22 ~ 23 @ Kyushu Univ, Fukuoka, Japan
 * [[VISC6.10]] 2026-10-08 ~ 09 @ Kyushu Univ, Fukuoka, Japan
+* [Barbados pangenome meeting](TBA) 2027-01-11 ~ 15 @ Barbados
+* [[VISC7]] 2027-02-08 ~ 12 @ Ishigaki island, Okinawa, Japan ([Graph Summit 2027](TBA))
 
 ## Assets
 
